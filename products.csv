@@ -1,0 +1,26 @@
+product_id,product_name,price,category
+p001,Laptop,1200.00,Electronics
+p002,Smartphone,800.00,Electronics
+p003,Headphones,150.00,Electronics
+p004,Coffee Maker,80.00,Home Goods
+p005,Blender,45.00,Home Goods
+p006,T-Shirt,25.00,Clothing
+p007,Jeans,50.00,Clothing
+p008,Jacket,120.00,Clothing
+p009,SQL for Beginners,35.00,Books
+p010,The Data Analyst,40.00,Books
+p011,Python Cookbook,55.00,Books
+p012,Desk Lamp,30.00,Home Goods
+p013,Running Shoes,90.00,Clothing
+p014,Wireless Mouse,60.00,Electronics
+p015,Fiction Novel,20.00,Books
+p016,Monitor,300.00,Electronics
+p017,Keyboard,75.00,Electronics
+p018,Toaster,35.00,Home Goods
+p019,Vacuum Cleaner,250.00,Home Goods
+p020,Winter Scarf,30.00,Clothing
+p021,Backpack,65.00,Clothing
+p022,Data Science 101,60.00,Books
+p023,History of Art,45.00,Books
+p024,Yoga Mat,28.00,Sports
+p025,Dumbbells (5kg),45.00,Sports
